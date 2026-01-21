@@ -1,0 +1,14 @@
+.DS_Store
+config/
+data/
+logs/
+*.log
+.env
+
+# NotebookLM scripts
+notebooklm/node_modules/
+notebooklm/config/config.json
+notebooklm/exports/
+notebooklm/chunks/
+notebooklm/drafts/
+notebooklm/data/

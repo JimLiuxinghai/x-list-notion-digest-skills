@@ -1,0 +1,16 @@
+{
+  "listUrl": "https://x.com/i/lists/2013541376945013033",
+  "listName": "AI-List",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "topK": 20,
+    "hourlyBullets": 5,
+    "dailyBullets": 10
+  },
+  "notion": {
+    "token": "",
+    "parentPageId": "",
+    "tweetsDatabaseId": "",
+    "summariesDatabaseId": ""
+  }
+}
